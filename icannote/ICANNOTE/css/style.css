@@ -1,0 +1,465 @@
+@charset "UTF-8";
+
+@import url('reset.css');
+@import url('font.css');
+
+.visual_wrap{position: relative;height: 100vh;width: 100%; background: url("/ICANNOTE/images/bg.png") center / cover no-repeat;animation: visualZoom 2s ease-out forwards;
+  z-index: -1; /* 컨텐츠보다 뒤에 배치 */
+}
+
+.visual_wrap header{display: flex;justify-content: space-between;align-items: center;}
+.visual_wrap header h1{margin-top: 155px;margin-left: 185px}
+.visual_wrap header nav{margin-top: 155px;margin-right: 185px;}
+.visual_wrap header nav ul.gnb{display: flex;justify-content: space-between;width: 245px;height: 15px;align-items: center;}
+.visual_wrap header nav ul.gnb li {}
+.visual_wrap header nav ul.gnb li a {color: #fff;}
+
+header nav ul.gnb a.more {width: 1px; display: flex; justify-content: center; align-items: center;}
+header .more::before {content: ''; width: 1px; height: 18px; background: #FFF; position: absolute; }
+
+/*  14번째줄 width랑 15번째줄 width랑 무슨 차이? 둘다 줘야하나? >> 질문 */
+
+.center_img {position: absolute;top: 50%;left: 50%;width: 1200px;height: 600px;
+background: url("/ICANNOTE/images/center_of_back.png") center / contain no-repeat;
+transform: translate(-50%,-50%); z-index: 1;}
+
+.visual_wrap .hero {}
+.visual_wrap .hero .textbox {position: relative; z-index: 2;text-align: center;color: #fff;margin-top: 120px;}
+.visual_wrap .hero .textbox .title {font-size: 100px; color: #fff; font-weight: 700px;font-family: 'SchoolSafetyPoster';
+  letter-spacing: 6px; margin-bottom: 20px;}
+.visual_wrap .hero .textbox p {font-size: 25px; color: #fff; font-weight: 300px;
+  letter-spacing: 0px; margin-bottom: 70px;}
+
+.visual_wrap .hero .textbox a.btn_download {width: 170px;display: flex;font-size: 19px;border: 1.5px solid #F4A340;;padding:16px 38px;border-radius: 11px;
+  justify-content: space-around;margin: 0 auto;gap: 10px;padding: 15px 30px;align-items: center;} 
+
+
+.info {padding: 150px 0; position: relative;background: url("/ICANNOTE/images/mountain.png") no-repeat center / cover;
+box-sizing: border-box;}
+/* info에 overflow 줄때랑 안줄때 차이점? 일단 보기 편해졌음..*/
+
+
+.inner { max-width: 1220px; ;display: flex; flex-direction: column;margin: 0 auto; padding: 0 20px;}
+  /* 이너 박스 자체는 화면 가운데에 둡니다. 왜 굳이 그래야하지? */
+
+
+.text_box {margin-bottom: 80px;}
+
+.text_box .subtitle {font-size: 25px;font-weight: 800; color: #000; display: block;
+  margin-bottom: 42px;letter-spacing: 4px;}
+
+.text_box .description {font-size: 18px;color: #666;line-height: 1.6; margin-bottom: 25px;}
+
+.text_box .main_title1 {
+  font-size: 44px;
+  font-weight: 800;
+  line-height: 1.3;
+  color: #222;
+}
+.text_box .main_title2 {
+  font-size: 44px;
+  font-weight: 600;
+  line-height: 1.3;
+  color: #222;
+}
+
+.card_wrap {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap; 
+}
+
+
+.card {
+  flex: 1;
+  min-width: 230px; /* 카드가 너무 작아지지 않게 방지 */
+  background: #fff;
+  border-radius: 25px;
+  padding: 30px 30px;
+  box-shadow: 10px 10px 30px rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  min-height: 250px;
+  position: relative;
+  
+}
+
+/* 6. 카드 상단 (제목 + 플러스 이미지 버튼) */
+.card_top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.card_top h3 {
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.card_top .section_more {width: 19px; display: flex; justify-content: center; align-items: center;}
+.card_top .section_more::before {content: ''; width: 2px; height: 9px; background: #000; position: absolute; transition: 0.3s;}
+.card_top .section_more::after {content: ''; width: 2px; height: 9px; background: #000; position: absolute; transform: rotate(90deg);}
+
+.card_top .section_more:hover::before {transform: rotate(45deg); height: 9px;width: 2px;}
+.card_top .section_more:hover::after {transform: rotate(135deg); height: 9px;width: 2px;}
+
+/* 7. 카드 중간 텍스트 */
+.card_text p {
+  font-size: 14px;
+  color: #555;
+  line-height: 1.5;
+}
+
+/* /* 8. 하단 주황색 아이콘 */
+.icon_box{margin: 60px 0px 0px 153px;width: 76px;height: 80px;border-radius: 14px;display: block;}
+.icon_box img{}
+
+/* icon_box margin bottom만 안맞아서 .card에 padding bottom을 줌 */
+
+/* 섹션 전체 배경 */
+.tools {
+  padding: 150px 0; position: relative;
+  background-color: #FBF2E6;
+  text-align: center;
+  min-height:100vh;
+  box-sizing: border-box;
+}
+
+.tool_inner { max-width: 1220px; margin: 0 auto; display: flex; flex-direction: column; }
+  /* 이너 박스 자체는 화면 가운데에 둡니다. 왜 굳이 그래야하지? */
+
+/* 텍스트 중앙 정렬 및 강조 */
+.text_box.center .main_title {font-size: 40px;margin-bottom: 20px;}
+
+.text_box.center .point {color: #F4A340;}
+.text_box.center p{font-size: 18px;color: #000;font-size: 300;}
+
+/* 슬라이드 레이아웃 */
+.slide_wrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  margin-top: 50px;
+}
+
+.slide_container {
+  display: flex;
+  gap: 30px;
+}
+
+/* 개별 도구 카드 */
+.tool_card {
+  width: 520px;
+  height: 200px;
+  background: #fff;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+  opacity: 0.5; /* 옆에 있는 카드는 흐리게 */
+  background: url(/ICANNOTE/images/point_tool.png);
+}
+
+.tool_card .icon {width: 35px;height: 35px;}
+.tool_card .icon img{}
+.tool_card.active {
+  opacity: 1; /* 가운데 카드는 선명하게 */
+  border: 2px solid #F4A340; /* 활성화 표시 */
+}
+
+/* 좌우 화살표 버튼 */
+.arrow {
+  width: 50px;
+  height: 50px;
+  background-color: #F4A340;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  z-index: 10;
+}
+
+.arrow.prev { left: 300px; }
+.arrow.next { right: 300px; }
+
+
+
+/* 하단 페이지네이션 */
+.pagination {
+  margin-top: 40px;
+  display: flex;
+  justify-content: center;
+}
+
+.indicator {
+  background: #333;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 30px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  background: red;
+  border-radius: 50%;}
+
+  .example { 
+  padding: 150px 0; 
+  position: relative; 
+  
+  /* 배경 이미지 설정 시작 */
+  background: url("/ICANNOTE/images/section3_bg.png") no-repeat right bottom;
+  height: auto;
+
+  max-width: 1220px; margin: 0 auto; 
+  /* background-size: auto 80%; 이미지 크기 조절 (높이 80%, 가로는 자동) */
+  background-attachment: scroll; /* 스크롤 시 배경도 함께 스크롤 */
+  /* 배경 이미지 설정 끝 */}
+
+  .example_inner { max-width: 1220px; margin: 0 auto; display: flex; flex-direction: column;overflow: hidden;}
+  .example_inner .example_inner_left { max-width: 1220px; display: flex; flex-direction: column;justify-content: flex-start;}
+  .example_inner h2 {font-size: 40px;font-weight: 600;}
+  /* .example_inner .example_inner_left {margin-left: 360px;} */
+
+/* 탭 버튼 스타일 (이전과 동일) */
+.tab_menu { margin: 30px 0; display: flex; gap: 10px;}
+.tab_menu button {
+  padding: 10px 25px;
+  border-radius: 20px;
+  border: 2px solid #ddd;
+  background: #fff;
+  cursor: pointer;
+  font-size: 18px;
+}
+.tab_menu button.active {
+  background: #F4A340; /* 주황색 활성화 */
+  color: #fff;
+  border-color: #F4A340;
+}
+.container { display: flex; gap: 70px; width: 100%; max-width: 1220px;box-sizing: border-box;max-height: 500px;align-items: stretch;}
+.left-card { flex: 1; position: relative; border-radius: 12px; overflow: hidden;  box-shadow: 0 4px 12px rgba(0,0,0,0.7)
+   }
+.left-card-bg { width: 100%; object-fit: cover; display: block;box-sizing: border-box; height: auto; object-fit: cover;}
+.left-overlay { position: absolute; top:60%; left: 0; width: 100%; padding:30px;}
+.left-title { font-size: 18px !important; font-weight: 400; color: #111; margin-bottom: 20px; line-height: 1.4; } 
+
+.profile-area { display: flex; align-items: center; margin-bottom: 25px; }
+.profile-img { width: 40px; height: 40px; border-radius: 50%; background-color: #ddd; margin-right: 10px; object-fit: cover; }
+.profile-info h4 { font-size: 14px; font-weight: 700; color: #333; margin-bottom: 8px;}
+.profile-info p { font-size: 12px; color: #888; }
+
+.btn-play { display: inline-flex; align-items: center; padding: 10px 20px; border: 1px solid #ddd; border-radius: 50px; background: white; font-size: 14px; font-weight: 500; color: #333; text-decoration: none; transition: background 0.2s; cursor: pointer; }
+.btn-play:hover { background-color: #f0f0f0; }
+.btn-play::after { content: '>'; margin-left: 8px; font-size: 12px; }
+
+.right-list { flex: 1; display: flex; flex-direction: column; gap:26px; align-items: center;justify-content: space-evenly;}
+.list-item { display: flex; gap: 15px; background: #fff; }
+.list-thumb { width: 140px; height: 140px; border-radius: 8px; object-fit: cover; flex-shrink: 0; }
+.list-content { display: flex; flex-direction: column; justify-content: center; }
+.list-title { font-size: 16px; font-weight: 700; color: #111; margin-bottom: 8px; }
+.list-desc { font-size: 13px; color: #666; line-height: 1.4; margin-bottom: 8px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.list-tags { font-size: 12px; color: #999; }
+
+.view-all-btn { align-self: flex-end; margin-top: auto; font-size: 13px; color: #555; text-decoration: none; display: flex; align-items: center; font-weight: 700; }
+.view-all-btn::after { content: '>'; margin-left: 5px; }
+
+/* 1. 섹션 전체 배경색과 간격 */
+.series {background-color: #fdf5ed; /* 사진 속 연한 살구색 배경 */
+ padding: 120px 0;          /* 위아래로 넉넉하게 공간 확보 */
+  overflow: hidden;
+  height: 100vh;
+  padding: 150px 0;
+}
+
+
+
+/* 2. 중앙 정렬 바구니 */
+
+.series_inner {
+  max-width: 1220px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+
+
+/* 3. 왼쪽 타이틀 (엄청 크고 굵게!) */
+
+.series_text {
+  margin-top: 70px;
+}
+
+
+
+.series_text h2 {
+  font-size: 80px;      /* 사진처럼 아주 크게 */
+  font-weight: 900;     /* 아주 두껍게 (Black) */
+  color: #000;
+  line-height: 0.9;     /* 줄 간격을 좁혀서 스타일리시하게 */
+  letter-spacing: -2px; /* 글자 사이 간격도 살짝 좁힘 */
+  margin-bottom: 35px;
+
+}
+
+
+
+.series_text p {
+  font-size: 18px;
+  color: #333;
+  font-weight: 500;
+  margin-bottom: 100px;
+}
+
+
+
+/* 4. 카드 리스트 정렬 */
+
+.series_cards {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;           /* 카드 사이 간격 */
+  list-style: none;    /* ul 점 지우기 */
+  padding: 0;
+  margin: 0 auto;
+  max-width: 900px;}
+
+
+
+.series .series_cards li{
+
+/* 1. 각 카드 리스트 아이템 (기준점 설정) */
+position: relative;
+  width: 140px;               /* 원하는 가로 크기 */
+  aspect-ratio: 1 / 1;        /* ★ 높이를 너비와 똑같이 맞춰 정사각형 생성 */
+  
+  background-color: #fff;
+  border-radius: 40px;
+  overflow: hidden;           /* 호버 시 주황색 박스가 삐져나가지 않게 */
+  cursor: pointer;
+  
+  /* 내부 이미지를 한가운데 배치하기 위한 설정 */
+  display: flex;
+  align-items: center;        /* 수직 중앙 정렬 */
+  justify-content: center;     /* 수평 중앙 정렬 */
+  
+  /* 그림자 효과 (사진 느낌 재현) */
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease;
+   border: 10px solid #ff8e32;
+}
+
+/* 카드 내부 이미지 스타일 */
+
+.series .series_cards li img {
+  width: 60%;                 /* 상자 안에서 이미지 크기 조절 (적당하게) */
+  height: auto;
+  object-fit: contain;
+  display: block;
+ 
+}
+
+/* 호버 시 효과 (기존 코드 보완) */
+.series .series_cards li[class^="series_card"]:hover {
+  transform: translateY(-10px); /* 살짝 위로 올라가는 효과 추가 */
+}
+
+/* 호버 시 나타날 주황색 상자 (정사각형 안을 꽉 채움) */
+.card_hover {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 140%;
+  height: 140%;
+  background-color: #ff8e32;
+  padding: 30px;
+  box-sizing: border-box;
+  color: #fff;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  border-radius: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;     /* 텍스트도 세로 중앙 정렬 */
+  z-index: 10;
+}
+
+.card_hover h2{font-size: 14px;margin-bottom: 10px;}
+.series_cards li:hover .card_hover {
+  opacity: 1;
+}
+/* 4. 다운로드 버튼 스타일 (누락된 부분 추가) */
+.download_btn {
+  align-self: flex-end;   /* 버튼을 오른쪽 아래로 */
+  background: #fff;
+  color: #ff8e32;
+  padding: 8px 20px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  margin-top: 15px;
+  font-size: 12px;
+}
+
+/* 6. 카드 안의 아이콘 이미지 */
+.series_card img {
+  width: 100%;  /* 카드 안에서 아이콘이 차지하는 크기 */
+  height: auto;
+  object-fit: contain;
+display: flex;
+justify-content: center;
+align-items: center;}
+
+.footer {
+  background-color: #37474f; /* 사진 속 어두운 남회색 배경 */
+  padding: 40px 0;           /* 위아래 여백 */
+  color: #fff;               /* 글자색 흰색 */
+}
+
+.footer_inner {
+  width: 100%;
+  max-width: 1220px;         /* 상단 컨텐츠들과 동일한 가이드라인 너비 */
+  margin: 0 auto;            /* 중앙 정렬 */
+  padding: 0 20px;           /* 양옆 여백 */
+  display: flex;             /* 가로 정렬 */
+  align-items: center;       /* 수직 중앙 정렬 */
+  gap: 40px;                 /* 로고와 문구 사이 간격 */
+}
+
+.footer_logo {
+  font-size: 24px;
+  font-weight: 900;          /* 로고처럼 두껍게 */
+  letter-spacing: 1px;       /* 자간 조절 */
+}
+
+.copyright {
+  font-size: 13px;           /* 카피라이트는 작게 */
+  color: #cfd8dc;            /* 살짝 흐린 회색으로 가독성 조절 */
+  font-weight: 300;
+}
+
+
+
+/* ★ 확대 애니메이션 정의 */
+@keyframes visualZoom {
+  0% {transform: scale(1.1); /* 1.2배 큰 상태에서 시작 */}
+  100% {
+    transform: scale(1.0);   /* 원래 크기(1배)로 돌아오며 안착 */
+  }
+}}
+@media (max-width: 768px) {
+    .ican-title { font-size: 40px; }
+    .ican-icon-card { width: 110px; height: 110px; border-width: 6px; }
+}
